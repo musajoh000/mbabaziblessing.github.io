@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse Bless Fashion House lookbooks, styling inspiration, and signature luxury moments." />
+    <title>Lookbook | Bless Fashion House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="icon" href="images/logo.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <style>
+      body { margin: 0; background: #0f0f0f; color: #f4f1e7; font-family: 'Inter', sans-serif; }
+      main { padding: 5rem 1.25rem 4rem; }
+      .hero-card { max-width: 900px; margin: 0 auto; padding: 2.5rem; border-radius: 32px; background: linear-gradient(135deg, rgba(212,175,55,0.16), rgba(255,255,255,0.05)); border: 1px solid rgba(212,175,55,0.2); }
+      .hero-card h1 { font-size: clamp(2rem, 4vw, 3rem); margin: 0.4rem 0 1rem; }
+      .hero-card p { color: rgba(244,241,231,0.82); line-height: 1.8; }
+      .grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 2rem; }
+      .card { padding: 1.25rem; border-radius: 24px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08); }
+      .card h2 { font-size: 1.05rem; margin: 0 0 0.5rem; }
+      .card p { color: rgba(244,241,231,0.74); margin: 0; line-height: 1.7; }
+    </style>
+  </head>
+  <body>
+    <div class="loading-screen" aria-hidden="true">
+      <img src="images/logo.svg" alt="Bless logo" class="loading-logo" />
+      <div class="loading-ring"></div>
+    </div>
+
+    <main>
+      <section class="hero-card">
+        <p class="eyebrow">Lookbook</p>
+        <h1>Luxury dressing, styled with intention.</h1>
+        <p>From tailored essentials to statement occasionwear, our lookbook highlights the pieces and finishing touches that define the Bless experience.</p>
+        <a href="shop.html" class="btn btn-gold">Explore the collection</a>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Signature tailoring</h2>
+          <p>Sharp cuts, sculpted layers, and elevated staples for a polished wardrobe.</p>
+        </article>
+        <article class="card">
+          <h2>Evening edit</h2>
+          <p>Refined silhouettes and rich textures for celebrations, evenings, and special occasions.</p>
+        </article>
+        <article class="card">
+          <h2>Corporate polish</h2>
+          <p>Uniform and professional dressing that balances comfort, prestige, and precision.</p>
+        </article>
+      </section>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

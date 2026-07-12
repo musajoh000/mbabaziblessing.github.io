@@ -1,0 +1,149 @@
+:root {
+  --account-bg: #141312;
+  --account-surface: #1e1c18;
+  --account-muted: #b9ab8a;
+  --account-border: rgba(255, 255, 255, 0.08);
+}
+
+.account-page {
+  padding: 4rem 0;
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: #f5f0e8;
+}
+
+.account-hero {
+  margin-bottom: 2rem;
+  padding: 2.5rem 1.25rem;
+  border-radius: 32px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.12), rgba(255, 255, 255, 0.04));
+}
+
+.account-hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 1.5rem;
+}
+
+.account-sidebar {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.account-tab {
+  display: block;
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  border: 1px solid var(--account-border);
+  background: var(--account-surface);
+  color: #f5f0e8;
+  text-align: left;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease;
+}
+
+.account-tab.active,
+.account-tab:hover {
+  background: rgba(212, 175, 55, 0.15);
+  border-color: rgba(212, 175, 55, 0.3);
+}
+
+.account-content {
+  padding: 1.5rem;
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.account-panel {
+  display: none;
+}
+
+.account-panel.active {
+  display: block;
+}
+
+.overview-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.overview-card,
+.order-card,
+.wishlist-item,
+.address-card,
+.payment-card {
+  padding: 1.25rem;
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--account-border);
+}
+
+.overview-card h3,
+.order-card strong,
+.payment-card p {
+  margin: 0 0 0.75rem;
+}
+
+.account-form,
+.checkout-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.account-form label,
+.checkout-grid label {
+  display: grid;
+  gap: 0.5rem;
+  color: #f4efdc;
+}
+
+.account-form input,
+.account-form select,
+.checkout-grid input,
+.checkout-grid select,
+.checkout-grid textarea {
+  width: 100%;
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #fef7eb;
+}
+
+.account-form button {
+  width: fit-content;
+  min-width: 180px;
+}
+
+.order-card,
+.wishlist-item,
+.address-card,
+.payment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.wishlist-item button,
+.address-card button,
+.payment-card button,
+.account-panel .btn-secondary {
+  border-radius: 999px;
+  padding: 0.85rem 1.15rem;
+}
+
+@media (max-width: 900px) {
+  .account-grid,
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+}

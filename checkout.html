@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Complete your Bless Fashion House purchase with secure checkout and delivery details." />
+    <meta name="theme-color" content="#111111" />
+    <title>Checkout — Bless Fashion House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body class="cart-page">
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Bless Fashion House Logo" />
+          <div class="logo-text">
+            <h2>Bless Fashion House</h2>
+            <span>Style Confidence, Wear Bless</span>
+          </div>
+        </a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+          <div class="nav-actions">
+            <button class="cart-icon" type="button" aria-label="Open cart">
+              🛒
+              <span class="cart-badge" data-count="0"></span>
+            </button>
+            <a class="account-icon" href="account.html" aria-label="Account page">👤</a>
+            <button class="theme-toggle" type="button" aria-label="Toggle color theme">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Checkout</p>
+        <h1>Review your order and submit shipping details.</h1>
+      </div>
+      <div class="checkout-grid">
+        <section class="checkout-card">
+          <h2>Shipping & payment</h2>
+          <form class="checkout-form">
+            <label>Full name<input type="text" name="name" placeholder="Jane Doe" required /></label>
+            <label>Email<input type="email" name="email" placeholder="jane@example.com" required /></label>
+            <label>Phone<input type="tel" name="phone" placeholder="+256 765 687 055" required /></label>
+            <label>Delivery address<textarea name="address" rows="3" placeholder="123 Style Avenue, Accra" required></textarea></label>
+            <label>Payment method<select name="payment">
+              <option value="card">Credit card</option>
+              <option value="mobile">Mobile money</option>
+              <option value="cod">Cash on delivery</option>
+            </select></label>
+            <button class="btn btn-primary" type="submit">Place order</button>
+          </form>
+        </section>
+        <section class="checkout-card">
+          <h2>Order summary</h2>
+          <div class="checkout-items"></div>
+          <div class="checkout-total"></div>
+        </section>
+      </div>
+    </main>
+
+    <div class="mini-cart-backdrop"></div>
+    <aside class="mini-cart-panel">
+      <div class="mini-cart-header">
+        <h2>Your cart</h2>
+        <button class="btn-close" aria-label="Close cart">×</button>
+      </div>
+      <div class="mini-cart-items"></div>
+      <div class="mini-cart-summary"></div>
+      <div class="cart-actions">
+        <a href="cart.html" class="btn-cart">View Cart</a>
+        <a href="checkout.html" class="btn-checkout">Checkout</a>
+      </div>
+    </aside>
+
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

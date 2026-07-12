@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Luxury fashion illustration">
+  <rect width="800" height="600" rx="40" fill="#f7efe0"/>
+  <rect x="80" y="80" width="640" height="440" rx="32" fill="#111111"/>
+  <rect x="135" y="135" width="260" height="320" rx="24" fill="#faf5eb"/>
+  <rect x="430" y="150" width="220" height="290" rx="24" fill="#d4af37"/>
+  <rect x="170" y="185" width="190" height="110" rx="18" fill="#111111"/>
+  <rect x="463" y="190" width="154" height="90" rx="18" fill="#111111"/>
+  <path d="M230 370c30-46 76-70 130-70 58 0 101 24 128 72" stroke="#d4af37" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <circle cx="245" cy="430" r="28" fill="#111111"/>
+  <circle cx="530" cy="430" r="28" fill="#111111"/>
+</svg>

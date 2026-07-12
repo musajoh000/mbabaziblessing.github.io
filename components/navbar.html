@@ -1,0 +1,205 @@
+<header class="navbar-header" data-navbar>
+  <div class="navbar-shell container">
+    <a href="index.html" class="navbar-brand" aria-label="Bless Fashion House home">
+      <img src="https://i.postimg.cc/6pccJbBq/c21b0e4f-4bea-4946-b85e-150b76939754.png" alt="Bless Fashion House logo" class="navbar-logo" />
+      <div class="brand-copy">
+        <span class="brand-name">Bless</span>
+        <span class="brand-name brand-name-secondary">Fashion House</span>
+        <span class="brand-tagline">Luxury fashion, tailored elegance</span>
+      </div>
+    </a>
+
+    <button class="navbar-toggle" type="button" aria-expanded="false" aria-label="Open main menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navbar-main" aria-label="Primary navigation">
+      <ul class="navbar-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="navbar-item has-dropdown" data-menu="shop">
+          <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mega-menu-panel">Shop <i class="fa-solid fa-chevron-down"></i></button>
+        </li>
+        <li class="navbar-item has-dropdown" data-menu="tailoring">
+          <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mega-menu-panel">Tailoring <i class="fa-solid fa-chevron-down"></i></button>
+        </li>
+        <li class="navbar-item has-dropdown" data-menu="uniforms">
+          <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mega-menu-panel">Uniforms <i class="fa-solid fa-chevron-down"></i></button>
+        </li>
+        <li class="navbar-item has-dropdown" data-menu="services">
+          <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mega-menu-panel">Services <i class="fa-solid fa-chevron-down"></i></button>
+        </li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li class="navbar-item has-dropdown" data-menu="about">
+          <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mega-menu-panel">About <i class="fa-solid fa-chevron-down"></i></button>
+        </li>
+        <li class="navbar-item has-dropdown" data-menu="contact">
+          <button type="button" aria-haspopup="true" aria-expanded="false" aria-controls="mega-menu-panel">Contact <i class="fa-solid fa-chevron-down"></i></button>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="navbar-actions">
+      <button type="button" class="icon-btn icon-search" aria-label="Search site" data-action="search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <a href="account.html#wishlist" class="icon-btn icon-wishlist" aria-label="Wishlist">
+        <i class="fa-regular fa-heart"></i>
+      </a>
+      <button type="button" class="icon-btn icon-cart" aria-label="View cart" data-action="cart">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-counter" aria-live="polite">0</span>
+      </button>
+      <div class="user-menu" data-user-menu>
+        <button type="button" class="icon-btn icon-user" aria-haspopup="true" aria-expanded="false" aria-label="Open user menu" data-action="user">
+          <i class="fa-regular fa-user"></i>
+        </button>
+        <div class="user-dropdown" role="menu" aria-hidden="true"></div>
+      </div>
+      <button type="button" class="icon-btn theme-toggle-btn" aria-label="Toggle color mode" data-theme-toggle>
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <a href="shop.html" class="btn btn-gold navbar-shop-now">Shop Now</a>
+    </div>
+  </div>
+
+  <div class="mega-menu-panel" id="mega-menu-panel" aria-hidden="true" role="region" tabindex="-1"></div>
+
+  <div class="search-overlay" aria-hidden="true">
+    <div class="search-shell container">
+      <div class="search-header">
+        <div>
+          <p class="eyebrow">Search Bless Fashion House</p>
+          <h2>Discover luxury fashion, tailoring, uniforms, and more.</h2>
+        </div>
+        <button type="button" class="icon-btn icon-close" aria-label="Close search" data-action="close-search">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="search-input-wrap">
+        <label class="search-label">
+          <input type="search" class="search-input" placeholder="Search collections, brands, or services" autocomplete="off" aria-label="Search" data-search-input />
+        </label>
+        <div class="shortcut-pill">Press <kbd>Esc</kbd> to close</div>
+      </div>
+      <div class="search-results">
+        <div class="search-section">
+          <h3>Popular searches</h3>
+          <div class="chip-list" data-popular-searches></div>
+        </div>
+        <div class="search-section">
+          <h3>Recent searches</h3>
+          <div class="chip-list" data-recent-searches></div>
+        </div>
+        <div class="search-section search-suggestions">
+          <h3>Suggestions</h3>
+          <ul class="suggestion-list" data-suggestions></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="mini-cart-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <p class="eyebrow">Your cart</p>
+        <h3>Luxury essentials ready for checkout</h3>
+      </div>
+      <button type="button" class="icon-btn icon-close" aria-label="Close cart drawer" data-action="close-cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="mini-cart-items" data-mini-cart-items></div>
+    <div class="drawer-summary" data-mini-cart-summary></div>
+    <div class="drawer-actions">
+      <a href="cart.html" class="btn btn-secondary">Continue Shopping</a>
+      <a href="checkout.html" class="btn btn-gold">Checkout</a>
+    </div>
+  </aside>
+
+  <aside class="mobile-menu-drawer" aria-hidden="true" id="navbarMobile">
+    <div class="mobile-menu-header">
+      <div>
+        <span class="eyebrow">Menu</span>
+        <h3>Browse Bless</h3>
+      </div>
+      <button type="button" class="icon-btn icon-close" aria-label="Close mobile menu" data-action="close-mobile">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="mobile-search-box">
+      <input type="search" placeholder="Search products & services" aria-label="Mobile search" data-mobile-search />
+    </div>
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li class="mobile-accordion" data-accordion="shop">
+          <button type="button">Shop</button>
+          <div class="mobile-accordion-content" data-menu="shop">
+            <a href="shop.html?category=suits">Suits</a>
+            <a href="shop.html?category=shirts">Shirts</a>
+            <a href="shop.html?category=t-shirts">T-Shirts</a>
+            <a href="shop.html?category=jeans">Jeans</a>
+            <a href="shop.html?category=trousers">Trousers</a>
+            <a href="shop.html?category=shoes">Shoes</a>
+          </div>
+        </li>
+        <li class="mobile-accordion" data-accordion="tailoring">
+          <button type="button">Tailoring</button>
+          <div class="mobile-accordion-content" data-menu="tailoring">
+            <a href="services.html#tailoring">Custom Tailoring</a>
+            <a href="services.html#alterations">Alterations</a>
+            <a href="services.html#measurements">Measurements</a>
+            <a href="services.html#wedding-wear">Wedding Wear</a>
+          </div>
+        </li>
+        <li class="mobile-accordion" data-accordion="uniforms">
+          <button type="button">Uniforms</button>
+          <div class="mobile-accordion-content" data-menu="uniforms">
+            <a href="shop.html?category=school-uniforms">School Uniforms</a>
+            <a href="shop.html?category=hospital-uniforms">Hospital Uniforms</a>
+            <a href="shop.html?category=hotel-uniforms">Hotel Uniforms</a>
+            <a href="shop.html?category=security-uniforms">Security Uniforms</a>
+          </div>
+        </li>
+        <li class="mobile-accordion" data-accordion="services">
+          <button type="button">Services</button>
+          <div class="mobile-accordion-content" data-menu="services">
+            <a href="services.html#embroidery">Embroidery</a>
+            <a href="services.html#printing">Printing</a>
+            <a href="services.html#branding">Branding</a>
+            <a href="services.html#delivery">Delivery</a>
+          </div>
+        </li>
+        <li><a href="lookbook.html">Lookbook</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li class="mobile-accordion" data-accordion="about">
+          <button type="button">About</button>
+          <div class="mobile-accordion-content" data-menu="about">
+            <a href="about.html">About Us</a>
+            <a href="about.html#story">Our Story</a>
+            <a href="about.html#mission">Mission & Vision</a>
+            <a href="about.html#faq">FAQ</a>
+          </div>
+        </li>
+        <li class="mobile-accordion" data-accordion="contact">
+          <button type="button">Contact</button>
+          <div class="mobile-accordion-content" data-menu="contact">
+            <a href="contact.html">Contact Us</a>
+            <a href="https://wa.me/256765687055">WhatsApp</a>
+            <a href="tel:+256765687055">Call Us</a>
+            <a href="contact.html">Book Appointment</a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="mobile-footer-actions">
+      <a href="login.html">Sign In</a>
+      <a href="register.html">Create Account</a>
+      <a href="cart.html">My Cart</a>
+      <a href="account.html">My Profile</a>
+    </div>
+  </aside>
+</header>

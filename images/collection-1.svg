@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Elegant fashion collection">
+  <rect width="800" height="600" rx="40" fill="#f7efe0"/>
+  <rect x="120" y="120" width="560" height="360" rx="28" fill="#111111"/>
+  <circle cx="295" cy="300" r="120" fill="#d4af37"/>
+  <rect x="410" y="220" width="180" height="140" rx="24" fill="#fff"/>
+</svg>

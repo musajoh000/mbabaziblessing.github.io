@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shop premium fashion, accessories, and tailoring-ready styles from Bless Fashion House." />
+    <meta name="theme-color" content="#111111" />
+    <title>Shop — Bless Fashion House</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Bless Fashion House Logo" />
+          <div class="logo-text">
+            <h2>Bless Fashion House</h2>
+            <span>Style Confidence, Wear Bless</span>
+          </div>
+        </a>
+        <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="shop.html" class="active">Shop</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+          <div class="nav-actions">
+            <button class="cart-icon" type="button" aria-label="Open cart">
+              🛒
+              <span class="cart-badge" data-count="0"></span>
+            </button>
+            <button class="theme-toggle" type="button" aria-label="Toggle color theme">
+              <i class="fa-solid fa-moon"></i>
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Shop</p>
+          <h1>Curated pieces for a polished wardrobe.</h1>
+          <p class="lead">Choose from fashion essentials, accessories, and tailoring-ready styles. Add what you love and review it instantly in your cart.</p>
+        </div>
+        <div class="products-grid">
+          <article class="product-card">
+            <img src="images/collection-1.svg" alt="Silk evening wrap dress" />
+            <div class="product-card-body">
+              <span class="eyebrow">Women’s fashion</span>
+              <h3>Silk evening wrap dress</h3>
+              <p>Elegant silhouette with rich satin texture, perfect for evenings and events.</p>
+              <div class="product-meta">
+                <span class="price">¢265.00</span>
+                <button class="btn btn-secondary" type="button" data-add-to-cart data-product='{"id":"dress-01","name":"Silk evening wrap dress","price":265.0,"size":"M","color":"Ivory","image":"images/collection-1.svg"}'>Add to cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="images/collection-2.svg" alt="Structured leather tote bag" />
+            <div class="product-card-body">
+              <span class="eyebrow">Accessories</span>
+              <h3>Structured leather tote</h3>
+              <p>Timeless carry-all with polished gold accents and soft suede interior.</p>
+              <div class="product-meta">
+                <span class="price">¢180.00</span>
+                <button class="btn btn-secondary" type="button" data-add-to-cart data-product='{"id":"bag-01","name":"Structured leather tote","price":180.0,"size":"One size","color":"Tan","image":"images/collection-2.svg"}'>Add to cart</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card">
+            <img src="images/collection-3.svg" alt="Classic tailored blazer" />
+            <div class="product-card-body">
+              <span class="eyebrow">Men’s fashion</span>
+              <h3>Classic tailored blazer</h3>
+              <p>Sharp tailoring with a modern fit for work, events, and elevated everyday wear.</p>
+              <div class="product-meta">
+                <span class="price">¢320.00</span>
+                <button class="btn btn-secondary" type="button" data-add-to-cart data-product='{"id":"blazer-01","name":"Classic tailored blazer","price":320.0,"size":"L","color":"Charcoal","image":"images/collection-3.svg"}'>Add to cart</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="section-heading">
+          <h2>Need help choosing?</h2>
+          <p class="lead">Our style team is available for consultations, custom tailoring, and size guidance.</p>
+          <a href="contact.html" class="btn btn-primary">Book a styling session</a>
+        </div>
+      </section>
+    </main>
+
+    <div class="mini-cart-backdrop"></div>
+    <aside class="mini-cart-panel">
+      <div class="mini-cart-header">
+        <h2>Your cart</h2>
+        <button class="btn-close" aria-label="Close cart">×</button>
+      </div>
+      <div class="mini-cart-items"></div>
+      <div class="mini-cart-summary"></div>
+      <div class="cart-actions">
+        <a href="cart.html" class="btn-cart">View Cart</a>
+        <a href="cart.html" class="btn-checkout">Checkout</a>
+      </div>
+    </aside>
+
+    <script src="js/script.js"></script>
+    <script src="js/cart.js"></script>
+  </body>
+</html>

@@ -1,0 +1,40 @@
+.mega-menu-grid,
+.mega-panel,
+.mega-panel a,
+.featured-panel,
+.featured-panel img {
+  box-sizing: border-box;
+}
+
+.mega-menu-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.mega-panel a {
+  transition: color 180ms ease, transform 180ms ease;
+}
+
+.mega-panel a:hover,
+.mega-panel a:focus {
+  color: #d4af37;
+  transform: translateX(2px);
+}
+
+.featured-panel {
+  border: 1px solid rgba(212, 175, 55, 0.16);
+}
+
+.featured-panel img {
+  transition: transform 220ms ease;
+}
+
+.featured-panel img:hover {
+  transform: scale(1.02);
+}
+
+@media (max-width: 900px) {
+  .mega-menu-grid {
+    grid-template-columns: 1fr;
+  }
+}

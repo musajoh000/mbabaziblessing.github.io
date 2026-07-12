@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Luxury accessories collection">
+  <rect width="800" height="600" rx="40" fill="#fcf8f2"/>
+  <rect x="160" y="140" width="480" height="320" rx="32" fill="#151515"/>
+  <rect x="240" y="180" width="320" height="240" rx="28" fill="#d4af37"/>
+  <rect x="300" y="220" width="200" height="120" rx="20" fill="#fff"/>
+</svg>
